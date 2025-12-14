@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SaidaDados1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6e70155c5f4af513b131b28039735b30098da958")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe26c697822a0826723abea955bffd5a92e0916b")]
 [assembly: System.Reflection.AssemblyProductAttribute("SaidaDados1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SaidaDados1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

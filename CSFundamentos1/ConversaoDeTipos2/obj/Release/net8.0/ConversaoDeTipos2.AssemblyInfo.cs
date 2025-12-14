@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConversaoDeTipos2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5fff1a98e819080a7484641362cd23c38f4c2d40")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe26c697822a0826723abea955bffd5a92e0916b")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConversaoDeTipos2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConversaoDeTipos2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

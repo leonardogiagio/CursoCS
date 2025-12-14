@@ -1,0 +1,15 @@
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\bin\Debug\net8.0\TiposDeDados2.exe
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\bin\Debug\net8.0\TiposDeDados2.deps.json
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\bin\Debug\net8.0\TiposDeDados2.runtimeconfig.json
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\bin\Debug\net8.0\TiposDeDados2.dll
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\bin\Debug\net8.0\TiposDeDados2.pdb
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\obj\Debug\net8.0\TiposDeDados2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\obj\Debug\net8.0\TiposDeDados2.AssemblyInfoInputs.cache
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\obj\Debug\net8.0\TiposDeDados2.AssemblyInfo.cs
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\obj\Debug\net8.0\TiposDeDados2.csproj.CoreCompileInputs.cache
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\obj\Debug\net8.0\TiposDeDados2.sourcelink.json
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\obj\Debug\net8.0\TiposDeDados2.dll
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\obj\Debug\net8.0\refint\TiposDeDados2.dll
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\obj\Debug\net8.0\TiposDeDados2.pdb
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\obj\Debug\net8.0\TiposDeDados2.genruntimeconfig.cache
+D:\Cursos\CursoCS\CSFundamentos1\TiposDeDados2\obj\Debug\net8.0\ref\TiposDeDados2.dll
