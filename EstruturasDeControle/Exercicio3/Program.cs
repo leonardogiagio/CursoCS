@@ -30,6 +30,17 @@ while (count <= 10) {
 
 Console.WriteLine($"\nA soma dos números é : {soma}");
 
+soma = 0;
+count = 1;
+
+do {
+    Console.Write($"{count} ");
+    soma += count;
+	count++;
+} while (count <= 10);
+
+Console.WriteLine($"\nA soma dos números é : {soma}");
+
 Console.WriteLine("\n\nFim do processamento");
 
 Console.ReadKey();

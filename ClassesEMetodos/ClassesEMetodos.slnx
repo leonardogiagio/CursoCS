@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="01ClasseEObjeto/01ClasseEObjeto.csproj" />
+  <Project Path="02Metodos/02Metodos.csproj" />
+  <Project Path="03MetodosComParametros/03MetodosComParametros.csproj" />
+  <Project Path="04Construtores/04Construtores.csproj" />
+  <Project Path="05This/05This.csproj" />
+  <Project Path="Exercicio01/Exercicio01.csproj" />
+</Solution>
